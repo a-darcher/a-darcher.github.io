@@ -56,12 +56,62 @@
             <section id="blurb">
                 <h2>hello &#127803;</h2>
                 <p>I study how human brains extract information from complex and naturalistic content.</p>
-                <p>I'm a PhD candidate co-supervised by <a href="https://mormannlab.github.io/" target="_blank">Florian Mormann</a> at the Universitätsklinikum Bonn and <a href="https://www.mackelab.org/" target="_blank">Jakob Macke</a> at the University of Tübingen.
+                <p>I'm a Doctoral Researcher co-supervised by <a href="https://mormannlab.github.io/" target="_blank">Florian Mormann</a> at the Universitätsklinikum Bonn and <a href="https://www.mackelab.org/" target="_blank">Jakob Macke</a> at the University of Tübingen.
                 My work focuses on how single neurons in the human hippocampus, amygdala, and neighboring regions represent semantic content, such as people, places, and objects.
                 In particular, I study how single neurons develop such representations, and how these representations are affected by the complexity of the stimulus presentation.
             
             </p>
                 <p>Prior to my PhD studies, I adapted meditation practices to treat symptoms of social isolation and depression in at-risk patient groups.</p>
+            </section>
+
+            <section id="projects">
+                <h2>projects</h2>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>movie + brain</h3>
+                        <p>How is the semantic content of a movie processed by populations of single neurons in the human brain?</p>
+                        <br>
+                        <p>This project is the result of a collaboration between the <a href="https://mormannlab.github.io/" target="_blank">Mormann Lab</a>, <a href="https://www.mackelab.org/" target="_blank">Machine Learning for Sciences, Uni. Tübingen</a>, and the <a href="https://dvl.cit.tum.de" target="_blank">Dynamic and Vision Learning Group, TU Munich</a>, and comprises novel empirical results, a large-scale public dataset, and an open-sourced database environment.</p>
+                    </div>
+
+                    <div class="project-list">
+                        <div class="project-paper">
+                            <img src="images/2025_decoding.png" alt="Decoding figure">
+                            <div class="project-paper-copy">
+                                <h4><a href="https://elifesciences.org/reviewed-preprints/106758" target="_blank">Decoding movie content from neuronal population activity in the human medial temporal lobe</a></h4>
+                                <ul>
+                                    <p><strong>tldr:</strong> predicting the semantic content of a movie frame from the population neural activity</p>
+                                    <p> We developed a novel approach for decoding high-level movie content from a dynamic and naturalistic stimulus and leverage different model architectures and classic single-neuron methods to determine the role of temporal information and tuning in forming the neural representation.</p>
+                                    <p> <a href="https://www.nature.com/articles/s41597-026-01157-0" target="_blank">paper</a> | <a href="https://dandiarchive.org/dandiset/001616/0.260702.0824" target="_blank">data</a> | <a href="https://github.com/mormannlab/SUMMER" target="_blank">code</a></p>
+                                </ul>
+                            </div>
+                        </div>
+
+                        
+                        <div class="project-paper">
+                            <img src="images/2026_dataset.png" alt="SUMMER dataset figure">
+                            <div class="project-paper-copy">
+                                <h4><a href="https://www.nature.com/articles/s41597-026-01157-0" target="_blank">Human neuron activity during an 83-minute movie from 2,286 neurons and 29 patients</a></h4>
+                                <p><strong>tldr:</strong> the first public large-scale dataset of human single neurons recorded during a full-length movie</p>
+                                <p>We present a dataset of spike trains from medial temporal lobe neurons recorded while patients watched a feature film, enabling analyses of semantic content, temporal structure, and event boundaries in rich naturalistic stimuli.</p>
+                                <p><a href="https://www.nature.com/articles/s41597-026-01157-0" target="_blank">paper</a> | <a href="https://github.com/mackelab/epiphyte" target="_blank">code</a></p>
+                            </div>
+                        </div>
+
+                        <div class="project-paper">
+                            <img src="images/database_schematic.png" alt="epiphyte figure">
+                            <div class="project-paper-copy">
+                                <h4><a href="https://github.com/mackelab/epiphyte" target="_blank">Epiphyte: a relational database framework for naturalistic neuroscience experiments</a></h4>
+                                <p><strong>tldr:</strong> a worked solution for structuring naturalistic datasets for use across research centers</p>
+                                <p>An off-the-shelf database + code environment for organizing and analyzing neural data + complex, naturalistic stimuli.</p>
+                                <a href="https://github.com/mackelab/epiphyte/blob/a22b883c4f3bbfebd5506dd8659bdf06d8c17aeb/paper.pdf" target="_blank">preprint</a> | 
+                                <a href="https://github.com/mackelab/epiphyte" target="_blank">code</a> |
+                                <a href="https://www.mackelab.org/epiphyte/" target="_blank">docs</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </section>
 
 	    <section id="code">
@@ -85,11 +135,6 @@
             <section id="preprints">
                 <h2>preprints</h2>
                   <div class="publication-list">
-                
-                <p class="publication">
-                <a href="https://github.com/mackelab/epiphyte/blob/a22b883c4f3bbfebd5506dd8659bdf06d8c17aeb/paper.pdf" target="_blank">Epiphyte: a relational database framework for naturalistic neuroscience experiments.</a> (2026)<br>
-                <strong>Darcher, A.</strong>, Rapp, R., Müller, T.T., Gerken, F., Lappalainen, J.K., Dehnen, G., Kehl, M.S., Liebe, S., Leal-Taixé, L., Mormann, F., Macke, J.H. <i> In review.</i>
-                </p> 
 
                 <p class="publication">
                 <a href="https://www.biorxiv.org/content/early/2025/10/27/2025.10.21.682935" target="_blank">Semantic Tuning of Single Neurons in the Human Medial Temporal Lobe.</a> (2025)<br>
@@ -103,6 +148,12 @@
             <section id="peer-reviewed articles">
                 <h2>peer-reviewed articles</h2>
                 <div class="publication-list">
+                    <p class="publication">
+<a href="https://www.nature.com/articles/s41597-026-07955-0" target="_blank">Human neuron activity during an 83-minute movie from 2,286 neurons and 29 patients.</a> (2026)<br>
+<strong>Darcher A.</strong>*, <Gerken F.*, Niediek J., Kehl M.S., Reber T.P., Liebe S., Nett L., Racz A., Kunz L., Staresina B., Rapp R., Goncalves P.J., Elezi I., Borger V., Surges R., Leal-Taixé L., Macke J.H., Mormann F. <i>Nature Scientific Data.</i>
+<br> <i>* equal contribution.</i>
+</p>
+
                     <p class="publication">
 <a href="https://elifesciences.org/reviewed-preprints/106758" target="_blank">Decoding movie content from neuronal population activity in the human medial temporal lobe.</a> (2025)<br>
 Gerken F.*, <strong>Darcher A.,</strong>*, Goncalves P.J., Rapp R., Elezi I., Niediek J., Kehl M.S., Reber T.P., Liebe S., Macke J.H., Mormann F., Leal-Taixe L. <i>eLife.</i>
